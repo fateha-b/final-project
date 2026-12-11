@@ -102,10 +102,14 @@ document.querySelectorAll(".helmet-card").forEach((Card) => {
         }
         // On Favorites, hides cards whose titles aren't in the saved list.
         if (FavoritesGallery) {
+            const ImageLink = Card.querySelector("a[data-lightbox], a[href]");
+
             if (Favourites.includes(Title)) {
                 Card.hidden = false;
+                ImageLink.setAttribute("data-lightbox", "helmets");
             } else {
                 Card.hidden = true;
+                ImageLink.removeAttribute("data-lightbox");
             }
         }
     }
@@ -275,6 +279,7 @@ if (SurpriseButton) {
     function ShowRandomHelmet() {
         if (HelmetCards.length > 0) {
             const SelectedCard = GetRandomHelmet();
+            SelectedCard.querySelector("a").focus(); // Focus on the selected card for accessibility.
 
             SelectedCard.scrollIntoView({
                 behavior: "instant",
