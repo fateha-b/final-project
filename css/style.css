@@ -1,0 +1,622 @@
+/* General styles */
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    color: #111111;
+    background-color: #f3f3f3;
+    line-height: 1.5;
+}
+
+img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+/* I used inherit instead of the browser's default link color because my header and footer need white links, while other sections use dark text. */
+a {
+    color: inherit;
+}
+
+h1, h2, h3 {
+    font-family: Impact, "Arial Narrow", Arial, sans-serif;
+    font-weight: bold;
+    line-height: 1.15;
+}
+
+a:focus {
+    outline: 3px solid #1769cc;
+    outline-offset: 4px;
+}
+
+/* Skip link */
+.skip-link {
+    position: absolute;
+    top: -100px;
+    left: 16px;
+    padding: 12px;
+    background-color: white;
+    color: #111111;
+    font-weight: bold;
+    z-index: 1000;
+}
+
+.skip-link:focus {
+    top: 12px;
+}
+
+/* Header and navigation */
+.site-header {
+    padding: 16px 24px;
+    background-color: #08090b;
+    color: white;
+}
+
+.site-name {
+    display: inline-block;
+    font-family: Impact, "Arial Narrow", Arial, sans-serif;
+    font-size: 30px;
+    font-weight: bold;
+    line-height: 1.2;
+    text-decoration: none;
+    text-transform: uppercase;
+}
+
+.site-header nav {
+    margin-top: 12px;
+}
+
+.site-header nav ul {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    margin: 0;
+    padding: 0;
+    list-style-type: none;
+}
+
+.site-header nav a {
+    display: inline-block;
+    padding: 8px 0;
+    border-bottom: 3px solid transparent;
+    font-size: 13px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.site-header nav a.current,
+.site-header nav a:hover,
+.site-header nav a:focus {
+    border-bottom-color: #e00000;
+}
+
+/* Introduction */
+.hero {
+    padding: 24px;
+    background-color: #11121b;
+    color: white;
+}
+
+.section-label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-family: Impact, "Arial Narrow", Arial, sans-serif;
+    font-size: 16px;
+    font-weight: bold;
+    line-height: 1.2;
+    text-transform: uppercase;
+}
+
+#surprise-button {
+    border: none;
+    font-family: inherit;
+    font-size: inherit;
+    cursor: pointer;
+}
+
+#surprise-button:focus-visible {
+    outline: 3px solid #1769cc;
+    outline-offset: 4px;
+}
+
+/* I wanted to include a short line before the section headings to make it look cooler. I used this W3docs tutorial to use ::before to add a decorative line, then adjusted it for my design.
+
+W3docs. How to add lines before and after heading text. https://www.w3docs.com/snippets/css/how-to-add-lines-before-and-after-heading-text */
+
+.section-label::before {
+    content: "";
+    width: 36px;
+    height: 4px;
+    background-color: #e00000;
+}
+
+.hero h1 {
+    margin: 16px 0 12px;
+    font-size: 38px;
+    text-transform: uppercase;
+}
+
+.hero-text p {
+    margin: 0 0 20px;
+}
+
+.button {
+    display: inline-block;
+    padding: 12px 20px;
+    border-radius: 4px;
+    background-color: #b80000;
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.button:hover,
+.button:focus {
+    background-color: #920000;
+}
+
+/* Featured helmet */
+.featured-helmet {
+    margin-top: 20px;
+    border-radius: 6px;
+    overflow: hidden;
+    background-color: white;
+    color: #111111;
+}
+
+/* Lightbox helmet images */
+.featured-helmet a,
+.helmet-preview a {
+    display: block;
+}
+
+/* I referenced MDN Web Docs to learn how object-fit: cover and object-position work. My images have different dimensions, so I used it to make consistent sized images to produce a cleaner look.
+
+MDN Web Docs. object-fit. https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/object-fit */
+.featured-helmet img {
+    height: 190px;
+    object-fit: cover;
+    object-position: center 30%;
+}
+
+.featured-helmet .helmet-info {
+    padding: 10px;
+    text-align: center;
+}
+
+/* Only for intro image */
+.helmet-label {
+    margin: 0;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.photo-credit {
+    margin: 6px 0 0;
+    font-size: 12px;
+    font-style: italic;
+    line-height: 1.4;
+}
+
+/* Next race */
+.next-race {
+    padding: 20px 24px;
+    border-bottom: 1px solid #d5d5d5;
+}
+
+.next-race h2 {
+    margin: 0 0 8px;
+}
+
+.race-name {
+    margin: 0;
+    font-family: Impact, "Arial Narrow", Arial, sans-serif;
+    font-size: 24px;
+    font-weight: bold;
+    line-height: 1.2;
+}
+
+#race-start,
+#race-status {
+    margin: 8px 0 0;
+    font-size: 14px;
+}
+
+.countdown {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    margin-top: 16px;
+    text-align: center;
+}
+
+.countdown div {
+    padding: 0 8px;
+}
+
+.countdown-divider {
+    border-left: 1px solid #888888;
+}
+
+.countdown p {
+    margin: 0;
+    font-size: 12px;
+    text-transform: uppercase;
+}
+
+#countdown-days,
+#countdown-hours,
+#countdown-minutes,
+#countdown-seconds {
+    font-size: 28px;
+    font-weight: bold;
+    line-height: 1.2;
+}
+
+.timezone-note {
+    margin: 14px 0 0;
+    font-size: 12px;
+    font-style: italic;
+    text-align: center;
+}
+
+.calendar-link {
+    margin: 12px 0 0;
+    text-align: center;
+}
+
+.calendar-link a {
+    color: #a60000;
+    text-decoration: underline;
+}
+
+/* Collection previews */
+.collection-preview {
+    padding: 24px;
+}
+
+.cta-button {
+    margin-top: 24px;
+    text-align: center;
+}
+
+.section-header {
+    margin-bottom: 16px;
+}
+
+.section-header h2 {
+    margin: 0;
+    font-size: 25px;
+    text-transform: uppercase;
+}
+
+.preview-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 16px;
+}
+
+.helmet-preview {
+    display: grid;
+    grid-template-columns: 3fr 2fr;
+    align-items: start;
+    gap: 14px;
+}
+
+.helmet-preview img {
+    height: 108px;
+    border-radius: 5px;
+    object-fit: cover;
+}
+
+.helmet-preview h3 {
+    margin: 0 0 4px;
+    font-size: 18px;
+}
+
+.helmet-preview p {
+    margin: 0;
+    font-size: 13px;
+}
+
+.helmet-preview .photo-credit {
+    margin-top: 6px;
+    font-size: 12px;
+}
+
+/* Footer */
+.site-footer {
+    padding: 24px;
+    background-color: #08090b;
+    color: white;
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.footer-about {
+    grid-column: 1 / -1;
+}
+
+.footer-about p {
+    margin: 0;
+}
+
+.footer-about .site-name {
+    margin-bottom: 8px;
+    font-size: 26px;
+}
+
+.site-footer h2 {
+    margin: 0 0 8px;
+    font-size: 20px;
+}
+
+.site-footer ul {
+    margin: 0;
+    padding: 0;
+    list-style-type: none;
+}
+
+.site-footer li {
+    margin-bottom: 4px;
+}
+
+.site-footer li a {
+    display: inline-block;
+    padding: 6px 0;
+    font-size: 14px;
+    text-decoration: none;
+}
+
+.site-footer li a:hover,
+.site-footer li a:focus {
+    text-decoration: underline;
+}
+
+.footer-bottom {
+    margin: 20px 0 0;
+    font-size: 11px;
+    text-align: center;
+}
+
+/* ------------------------------------------------- EXPLORE PAGE */
+/* Helmet collection */
+.helmet-gallery {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 24px;
+    padding: 24px;
+}
+
+.helmet-card {
+    border: 1px solid #cccccc;
+    border-radius: 8px;
+    background-color: white;
+}
+
+/* Card header */
+.helmet-card-header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 16px;
+    padding: 16px;
+}
+
+.helmet-card-header p {
+    margin: 0;
+}
+
+/* Save button */
+.save-button {
+    padding: 10px 16px;
+    min-height: 44px;
+    border: 2px solid #b80000;
+    border-radius: 5px;
+    background-color: white;
+    color: #b80000;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.save-button:hover {
+    background-color: #fceaea;
+}
+
+.save-button:focus-visible {
+    outline: 3px solid #1769cc;
+    outline-offset: 4px;
+}
+
+/* Helmet photos */
+.helmet-card img {
+    height: 240px;
+    object-fit: cover;
+    object-position: center;
+}
+
+/* Race information and photo credit */
+.helmet-card .helmet-info {
+    padding: 16px;
+}
+
+.helmet-card .helmet-info p {
+    margin: 0 0 12px;
+}
+
+/* Expandable stories 
+I wanted users to be able to open and close each helmet's story without showing all the text at once. I used this MDN source to learn how to do that with the details and summary elements.
+
+MDN Web Docs. The Details disclosure element. https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/details
+*/
+.helmet-card details {
+    margin-top: 16px;
+    border-top: 1px solid #dddddd;
+}
+
+.helmet-card summary {
+    padding: 12px 0;
+    color: #a60000;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.helmet-card summary:hover {
+    text-decoration: underline;
+}
+
+/* Referenced this article to understand the difference between :focus and :focus-visible. I used :focus-visible so the outline appears during keyboard navigation instead of mouse clicks.
+
+Kaiser, J. (2024). Understanding the Difference Between :focus and :focus-visible in CSS. This Dot Labs.
+https://www.thisdot.co/blog/understanding-the-difference-between-focus-and-focus-visible-in-css
+*/
+.helmet-card summary:focus-visible {
+    outline: 3px solid #1769cc;
+    outline-offset: 4px;
+}
+
+.helmet-card details a {
+    display: inline-block;
+    padding: 8px 0;
+    color: #a60000;
+    text-decoration: underline;
+}
+
+/* ------------------------------------------------- FAVORITES PAGE */
+.favorites-empty {
+    padding: 48px 24px;
+    text-align: center;
+}
+
+.favorites-empty h2 {
+    margin: 0 0 16px;
+    font-size: 28px;
+}
+
+.favorites-empty p {
+    margin: 0 0 24px;
+}
+
+/* ------------------------------------------------- DESKTOP LAYOUT */
+/* Home Page */
+@media screen and (min-width: 1024px) {
+    .site-header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 32px;
+    }
+
+    .site-header nav {
+        margin-top: 0;
+    }
+
+    .site-header nav ul {
+        gap: 32px;
+    }
+
+    .site-header nav a {
+        font-size: 16px;
+    }
+
+    .hero {
+        display: flex;
+        align-items: center;
+        gap: 40px;
+    }
+
+    .hero-text {
+        flex: 1;
+    }
+
+    .featured-helmet {
+        flex: 1;
+        min-width: 0;
+        margin-top: 0;
+    }
+
+    .featured-helmet img {
+        height: 300px;
+    }
+
+    .preview-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 24px;
+    }
+
+    .helmet-preview {
+        grid-template-columns: 1fr;
+    }
+
+    .helmet-preview img {
+        height: 220px;
+    }
+
+    .footer-content {
+        grid-template-columns: 2fr 1fr 1fr;
+    }
+
+    .footer-about {
+        grid-column: auto;
+    }
+
+    /* Explore Page */
+    .helmet-gallery {
+        gap: 20px;
+    }
+
+    .helmet-card {
+        display: grid;
+        grid-template-columns: 280px 1fr;
+        align-items: start;
+    }
+
+    .helmet-card > a {
+        grid-column: 1;
+        grid-row: 1 / 3;
+        align-self: stretch;
+        position: relative;
+        min-height: 240px;
+    }
+
+    .helmet-card img {
+        position: absolute;
+        width: 100%;
+        height: 100%;
+    }
+
+    .helmet-card-header {
+        grid-column: 2;
+        grid-row: 1;
+        padding: 16px 20px 0;
+    }
+
+    .helmet-card .helmet-info {
+        grid-column: 2;
+        grid-row: 2;
+        padding: 12px 20px 16px;
+    }
+
+    .helmet-card details {
+        margin-top: 8px;
+    }
+}
+
+/* 
+Troubleshooting: MDN explains that CSS display rules can override hidden. My desktop Grid styles caused this for the helmets, so I added display: none for cards and the empty message when they have hidden set.
+
+MDN Web Docs. HTMLElement: hidden property.
+https://developer.mozilla.org/en-US/docs/Web/API/HTMLElement/hidden 
+*/
+.helmet-card[hidden],
+.favorites-empty[hidden] {
+    display: none;
+}

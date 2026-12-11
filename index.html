@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<!--
+I used ChatGPT to help draft the helmet descriptions, homepage text, and image alt text. Sources used for the helmet stories and photographs are credited separately.
+
+OpenAI. (2026). ChatGPT [Large language model]. https://chatgpt.com/
+-->
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="css/html5reset.css">
+    <link rel="stylesheet" href="dist/css/lightbox.css">
+    <link rel="stylesheet" href="css/style.css">
+
+    <title>Home | Helmet Stories</title>
+</head>
+
+<body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+    <header class="site-header">
+        <a class="site-name" href="index.html">Helmet Stories</a>
+
+        <nav aria-label="Main navigation">
+            <ul>
+                <li>
+                    <a class="current" href="index.html" aria-current="page">
+                        Home
+                    </a>
+                </li>
+                <li>
+                    <a href="explore.html">Explore Helmets</a>
+                </li>
+                <li>
+                    <a href="favorites.html">My Favorites</a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main">
+
+        <!-- Introduction and featured helmet -->
+        <section class="hero">
+            <div class="hero-text">
+                <p class="section-label">The 2026 Collection</p>
+
+                <h1>Every helmet has a story.</h1>
+
+                <p>
+                    Explore six special Formula 1 helmet designs from the
+                    2026 season and discover the people, places, and ideas
+                    behind them. Save your favorites as you browse.
+                </p>
+
+            </div>
+
+            <div class="featured-helmet">
+                <a
+                    href="images/albon-durian.jpg"
+                    data-lightbox="helmets"
+                    data-title="Alex Albon • The King of Fruits. Image via Alex Albon's official website."
+                    data-alt="Alex Albon's green durian-pattern helmet displayed among durians above a market price sign.">
+
+                    <img
+                        src="images/albon-durian.jpg"
+                        alt="Alex Albon's green durian-pattern helmet displayed among durians above a market price sign.">
+                </a>
+
+                <div class="helmet-info">
+                    <p class="helmet-label">
+                        Alex Albon • The King of Fruits
+                    </p>
+                    <p class="photo-credit">
+                        Image via Alex Albon's official website.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Next race info -->
+        <section class="next-race">
+            <div class="race-info">
+                <h2 class="section-label">Next race</h2>
+
+                <p class="race-name" id="race-name">
+                    Upcoming Grand Prix
+                </p>
+
+                <p id="race-start"></p>
+
+                <p id="race-status">
+                    Race details will appear here.
+                </p>
+            </div>
+
+            <div class="countdown">
+                <div>
+                    <p id="countdown-days">--</p>
+                    <p>Days</p>
+                </div>
+
+                <div class="countdown-divider">
+                    <p id="countdown-hours">--</p>
+                    <p>Hours</p>
+                </div>
+
+                <div class="countdown-divider">
+                    <p id="countdown-minutes">--</p>
+                    <p>Minutes</p>
+                </div>
+
+                <div class="countdown-divider">
+                    <p id="countdown-seconds">--</p>
+                    <p>Seconds</p>
+                </div>
+            </div>
+
+            <p class="timezone-note">Race time shown in your local time zone.</p>
+            <p class="calendar-link">
+                <a href="https://www.formula1.com/en/racing/2027">View the full 2027 F1 calendar</a>
+            </p>
+        </section>
+
+        <!-- Collection previews -->
+        <section class="collection-preview">
+            <div class="section-header">
+                <h2>A closer look</h2>
+            </div>
+
+            <div class="preview-grid">
+                <div class="helmet-preview">
+                    <a
+                        href="images/piastri-singapore-gp.jpg"
+                        data-lightbox="helmets"
+                        data-title="Oscar Piastri • Singapore GP 2026. Image via McLaren Formula 1 Team."
+                        data-alt="Turquoise helmet with a red-and-gold phoenix, pink flowers and gold Oscar lettering.">
+
+                        <img
+                            src="images/piastri-singapore-gp.jpg"
+                            alt="Turquoise helmet with a red-and-gold phoenix, pink flowers and gold Oscar lettering.">
+                    </a>
+
+                    <div class="helmet-info">
+                        <h3>Oscar Piastri • Peranakan Craftsmanship</h3>
+                        <p>Singapore GP 2026</p>
+                        <p class="photo-credit">
+                            Image via McLaren Formula 1 Team.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="helmet-preview">
+                    <a
+                        href="images/bottas-japan.jpeg"
+                        data-lightbox="helmets"
+                        data-title="Valtteri Bottas • Japanese GP 2026. Photo: Shy Rajdev."
+                        data-alt="Blue helmet decorated with cartoon food characters, flowers and curling waves.">
+
+                        <img
+                            src="images/bottas-japan.jpeg"
+                            alt="Blue helmet decorated with cartoon food characters, flowers and curling waves.">
+                    </a>
+
+                    <div class="helmet-info">
+                        <h3>Valtteri Bottas • A Taste of Japan</h3>
+                        <p>Japanese GP 2026</p>
+                        <p class="photo-credit">
+                            Photo: Shy Rajdev.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="helmet-preview">
+                    <a
+                        href="images/bortoleto-brazil-gp.jpeg"
+                        data-lightbox="helmets"
+                        data-title="Gabriel Bortoleto • São Paulo GP 2026. Image via Bell Racing."
+                        data-alt="White, green and yellow helmet showing Senna raising a trophy between black laurel branches.">
+
+                        <img
+                            src="images/bortoleto-brazil-gp.jpeg"
+                            alt="White, green and yellow helmet showing Senna raising a trophy between black laurel branches.">
+                    </a>
+
+                    <div class="helmet-info">
+                        <h3>Gabriel Bortoleto • Remembering Senna</h3>
+                        <p>São Paulo GP 2026</p>
+                        <p class="photo-credit">
+                            Image via Bell Racing.
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="cta-button">
+                <a class="button" href="explore.html">
+                    Explore the helmets
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="footer-content">
+            <div class="footer-about">
+                <p class="site-name">Helmet Stories</p>
+            </div>
+
+            <div class="footer-links">
+                <h2>Quick links</h2>
+
+                <ul>
+                    <li>
+                        <a href="index.html" aria-current="page">Home</a>
+                    </li>
+                    <li>
+                        <a href="explore.html">Explore Helmets</a>
+                    </li>
+                    <li>
+                        <a href="favorites.html">My Favorites</a>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="footer-social">
+                <h2>Follow F1</h2>
+
+                <ul>
+                    <li>
+                        <a href="https://www.instagram.com/f1/">
+                            F1 Instagram
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://www.formula1.com/">
+                            F1 Website
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <p class="footer-bottom">
+            © 2026 Fatehatul Bushra • SI 338 Final Project
+        </p>
+    </footer>
+
+    <script src="dist/js/lightbox-plus-jquery.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>

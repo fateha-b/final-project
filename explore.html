@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="en">
+<!--
+I used ChatGPT to help draft the helmet descriptions, homepage text, and image alt text. Sources used for the helmet stories and photographs are credited separately.
+
+OpenAI. (2026). ChatGPT [Large language model]. https://chatgpt.com/
+-->
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="css/html5reset.css">
+    <link rel="stylesheet" href="dist/css/lightbox.css">
+    <link rel="stylesheet" href="css/style.css">
+
+    <title>Explore Helmets | Helmet Stories</title>
+</head>
+
+<body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+    <header class="site-header">
+        <a class="site-name" href="index.html">Helmet Stories</a>
+
+        <nav aria-label="Main navigation">
+            <ul>
+                <li>
+                    <a href="index.html">Home</a>
+                </li>
+                <li>
+                    <a class="current" href="explore.html" aria-current="page">
+                        Explore Helmets
+                    </a>
+                </li>
+                <li>
+                    <a href="favorites.html">My Favorites</a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main">
+
+        <!-- Introduction -->
+        <section class="hero">
+            <div class="hero-text">
+                <p class="section-label">The 2026 Collection</p>
+
+                <h1>Explore helmets</h1>
+
+                <p>
+                    Discover the people, places, and ideas behind these special Formula 1 helmet designs.
+                </p>
+
+                <p>
+                    Select a photo for a closer look, or open a story to learn about the design.
+                </p>
+
+                <p>
+                    Click the button below to view a random helmet and story!
+                </p>
+                <button class="button" id="surprise-button" type="button">Surprise me</button>
+            </div>
+        </section>
+
+        <!-- Helmet collection -->
+        <div class="helmet-gallery">
+
+            <!-- Alex Albon -->
+            <section class="helmet-card">
+                <div class="helmet-card-header">
+                    <div>
+                        <h2>The King of Fruits</h2>
+                        <p>Alex Albon</p>
+                    </div>
+
+                    <button
+                        class="save-button"
+                        type="button"
+                        aria-label="Save Alex Albon's The King of Fruits helmet">
+                        Save
+                    </button>
+                </div>
+
+                <a
+                    href="images/albon-durian.jpg"
+                    data-lightbox="helmets"
+                    data-title="Alex Albon • The King of Fruits • Singapore GP 2026. Image via Alex Albon's official website."
+                    data-alt="Alex Albon's green durian-pattern helmet displayed among durians above a market price sign.">
+
+                    <img
+                        src="images/albon-durian.jpg"
+                        alt="Alex Albon's green durian-pattern helmet displayed among durians above a market price sign.">
+                </a>
+
+                <div class="helmet-info">
+                    <p>Singapore GP 2026</p>
+
+                    <p class="photo-credit">
+                        Image via Alex Albon's official website.
+                    </p>
+
+                    <!-- I wanted users to be able to open and close each helmet's story without showing all the text at once. I used this MDN source to learn how to do that with the details and summary elements.
+
+                    MDN Web Docs.  The Details disclosure element. https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/details -->
+                    <details>
+                        <summary>Read the story</summary>
+
+                        <p>
+                            Alex Albon chose the durian as a playful tribute
+                            to Singapore for its Grand Prix. Known as the
+                            King of Fruits, the durian is a recognizable
+                            part of the country's food culture and markets.
+                            His helmet recreates its spiky green skin and
+                            incorporates references to market price tags.
+                            His race number and a Marina Bay Sands icon add
+                            personal details while connecting the design
+                            to the race's setting.
+                        </p>
+
+                        <a href="https://www.alexalbon.com/articles/0602d748-595c-478e-a849-8fc00ac36455/say-hello-to-alex-s-durian-helmet">
+                            Story source: Alex Albon's helmet announcement
+                        </a>
+                    </details>
+                </div>
+            </section>
+
+            <!-- Oscar Piastri -->
+            <section class="helmet-card">
+                <div class="helmet-card-header">
+                    <div>
+                        <h2>Peranakan Craftsmanship</h2>
+                        <p>Oscar Piastri</p>
+                    </div>
+
+                    <button
+                        class="save-button"
+                        type="button"
+                        aria-label="Save Oscar Piastri's Peranakan Craftsmanship helmet">
+                        Save
+                    </button>
+                </div>
+
+                <a
+                    href="images/piastri-singapore-gp.jpg"
+                    data-lightbox="helmets"
+                    data-title="Oscar Piastri • Peranakan Craftsmanship • Singapore GP 2026. Image via McLaren Formula 1 Team."
+                    data-alt="Turquoise helmet with a red-and-gold phoenix, pink flowers and gold Oscar lettering.">
+
+                    <img
+                        src="images/piastri-singapore-gp.jpg"
+                        alt="Turquoise helmet with a red-and-gold phoenix, pink flowers and gold Oscar lettering.">
+                </a>
+
+                <div class="helmet-info">
+                    <p>Singapore GP 2026</p>
+
+                    <p class="photo-credit">
+                        Image via McLaren Formula 1 Team.
+                    </p>
+
+                    <details>
+                        <summary>Read the story</summary>
+
+                        <p>
+                            For Singapore, Oscar Piastri's helmet celebrates
+                            the host country's Peranakan heritage. Its
+                            turquoise design features flowers and a phoenix
+                            symbolizing virtue and prosperity. Artists
+                            Angeline Kong and Carolyn Law created a display
+                            version using around 350,000 hand-sewn glass beads
+                            over about two months. A separate painted version
+                            brought the intricate design onto the track,
+                            connecting a traditional craft with the
+                            Singapore race weekend.
+                        </p>
+
+                        <a href="https://www.marketing-interactive.com/android-puts-peranakan-heritage-on-oscar-piastri-s-f1-helmet">
+                            Story source: Marketing-Interactive
+                        </a>
+                    </details>
+                </div>
+            </section>
+
+            <!-- Lando Norris -->
+            <section class="helmet-card">
+                <div class="helmet-card-header">
+                    <div>
+                        <h2>Race Against Dementia</h2>
+                        <p>Lando Norris</p>
+                    </div>
+
+                    <button
+                        class="save-button"
+                        type="button"
+                        aria-label="Save Lando Norris's Race Against Dementia helmet">
+                        Save
+                    </button>
+                </div>
+
+                <a
+                    href="images/lando-canadian-gp.jpeg"
+                    data-lightbox="helmets"
+                    data-title="Lando Norris • Race Against Dementia • Canadian GP 2026. Photo: Ash Bibby."
+                    data-alt="Norris wearing a helmet with contrasting pink-and-blue brain-inspired patterns.">
+
+                    <img
+                        src="images/lando-canadian-gp.jpeg"
+                        alt="Norris wearing a helmet with contrasting pink-and-blue brain-inspired patterns.">
+                </a>
+
+                <div class="helmet-info">
+                    <p>Canadian GP 2026</p>
+
+                    <p class="photo-credit">
+                        Photo: Ash Bibby.
+                    </p>
+
+                    <details>
+                        <summary>Read the story</summary>
+
+                        <p>
+                            For Canada, Norris used his helmet to make the
+                            effects of dementia visible. Developed with
+                            researcher Dr Maura Malpetti, the split design
+                            contrasts a healthy brain with one affected by
+                            damaged connections between brain cells. The
+                            helmet supports Sir Jackie Stewart's Race
+                            Against Dementia charity, bringing a research
+                            story to the race track.
+                        </p>
+
+                        <a href="https://www.raceagainstdementia.com/news/lando-launches-prize-draw-to-win-grand-prix-helmet-in-support-of-dementia-research">
+                            Story source: Race Against Dementia
+                        </a>
+                    </details>
+                </div>
+            </section>
+
+            <!-- Arvid Lindblad -->
+            <section class="helmet-card">
+                <div class="helmet-card-header">
+                    <div>
+                        <h2>A Childhood Dream</h2>
+                        <p>Arvid Lindblad</p>
+                    </div>
+
+                    <button
+                        class="save-button"
+                        type="button"
+                        aria-label="Save Arvid Lindblad's A Childhood Dream helmet">
+                        Save
+                    </button>
+                </div>
+
+                <a
+                    href="images/arvid-british.jpeg"
+                    data-lightbox="helmets"
+                    data-title="Arvid Lindblad • A Childhood Dream • British GP 2026. Photo: Benjamin Uttley."
+                    data-alt="White helmet with colorful sketches, a Union flag and Dream Big lettering across the chin.">
+
+                    <img
+                        src="images/arvid-british.jpeg"
+                        alt="White helmet with colorful sketches, a Union flag and Dream Big lettering across the chin.">
+                </a>
+
+                <div class="helmet-info">
+                    <p>British GP 2026</p>
+
+                    <p class="photo-credit">
+                        Photo: Benjamin Uttley.
+                    </p>
+
+                    <details>
+                        <summary>Read the story</summary>
+
+                        <p>
+                            Lindblad's first British Grand Prix as an F1
+                            driver brought him back to the circuit where
+                            he had watched the cars with his dad at five
+                            years old. British-Indian artist Navinder
+                            Nangla created childlike sketches mapping the
+                            moments that helped him reach F1. References
+                            to his father's support and messages about
+                            dreaming big turn the helmet into a record
+                            of the journey he once imagined.
+                        </p>
+
+                        <a href="https://www.formula1.com/en/latest/article/lindblad-outlines-hopes-and-explains-helmet-design-for-incredibly-special-first-home-race-at-silverstone.7aJKwKv3brinmcMeo3X2yY">
+                            Story source: Formula 1's Lindblad interview
+                        </a>
+                    </details>
+                </div>
+            </section>
+
+            <!-- Valtteri Bottas -->
+            <section class="helmet-card">
+                <div class="helmet-card-header">
+                    <div>
+                        <h2>A Taste of Japan</h2>
+                        <p>Valtteri Bottas</p>
+                    </div>
+
+                    <button
+                        class="save-button"
+                        type="button"
+                        aria-label="Save Valtteri Bottas's A Taste of Japan helmet">
+                        Save
+                    </button>
+                </div>
+
+                <a
+                    href="images/bottas-japan.jpeg"
+                    data-lightbox="helmets"
+                    data-title="Valtteri Bottas • A Taste of Japan • Japanese GP 2026. Photo: Shy Rajdev."
+                    data-alt="Blue helmet decorated with cartoon food characters, flowers and curling waves.">
+
+                    <img
+                        src="images/bottas-japan.jpeg"
+                        alt="Blue helmet decorated with cartoon food characters, flowers and curling waves.">
+                </a>
+
+                <div class="helmet-info">
+                    <p>Japanese GP 2026</p>
+
+                    <p class="photo-credit">
+                        Photo: Shy Rajdev.
+                    </p>
+
+                    <details>
+                        <summary>Read the story</summary>
+
+                        <p>
+                            Bottas's Japanese Grand Prix helmet celebrates
+                            the race's setting through playful illustrations
+                            of Japanese food. Designed by his partner
+                            Tiffany Cromwell, it pairs a blue base with
+                            colorful characters and wave patterns. It
+                            brings a lighter, food-focused story to the
+                            collection alongside the personal tributes
+                            and cultural designs.
+                        </p>
+
+                        <a href="https://www.formula1.com/en/latest/article/9-moments-you-might-have-missed-from-the-2026-japanese-grand-prix.4q3PrCagqD8LdJSvAbLtUX">
+                            Story source: Formula 1's Japanese GP recap
+                        </a>
+                    </details>
+                </div>
+            </section>
+
+            <!-- Gabriel Bortoleto -->
+            <section class="helmet-card">
+                <div class="helmet-card-header">
+                    <div>
+                        <h2>Remembering Senna</h2>
+                        <p>Gabriel Bortoleto</p>
+                    </div>
+
+                    <button
+                        class="save-button"
+                        type="button"
+                        aria-label="Save Gabriel Bortoleto's Remembering Senna helmet">
+                        Save
+                    </button>
+                </div>
+
+                <a
+                    href="images/bortoleto-brazil-gp.jpeg"
+                    data-lightbox="helmets"
+                    data-title="Gabriel Bortoleto • Remembering Senna • São Paulo GP 2026. Image via Bell Racing."
+                    data-alt="White, green and yellow helmet showing Senna raising a trophy between black laurel branches.">
+
+                    <img
+                        src="images/bortoleto-brazil-gp.jpeg"
+                        alt="White, green and yellow helmet showing Senna raising a trophy between black laurel branches.">
+                </a>
+
+                <div class="helmet-info">
+                    <p>São Paulo GP 2026</p>
+
+                    <p class="photo-credit">
+                        Image via Bell Racing.
+                    </p>
+
+                    <details>
+                        <summary>Read the story</summary>
+
+                        <p>
+                            For his 2026 home race, Bortoleto honored
+                            Ayrton Senna's first Brazilian Grand Prix
+                            victory, 35 years after the 1991 race. The
+                            white design depicts Senna lifting the trophy
+                            after overcoming serious gearbox problems.
+                            The tribute reflects Bortoleto's admiration
+                            for his idol and a message of resilience
+                            and pursuing a dream.
+                        </p>
+
+                        <a href="https://www.audif1.com/en/news/2026/sao-paulo-grand-prix-a-home-race-like-no-other">
+                            Story source: Audi's home-race feature
+                        </a>
+                    </details>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="footer-content">
+            <div class="footer-about">
+                <p class="site-name">Helmet Stories</p>
+            </div>
+
+            <div class="footer-links">
+                <h2>Quick links</h2>
+
+                <ul>
+                    <li>
+                        <a href="index.html">Home</a>
+                    </li>
+                    <li>
+                        <a href="explore.html" aria-current="page">
+                            Explore Helmets
+                        </a>
+                    </li>
+                    <li>
+                        <a href="favorites.html">My Favorites</a>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="footer-social">
+                <h2>Follow F1</h2>
+
+                <ul>
+                    <li>
+                        <a href="https://www.instagram.com/f1/">
+                            F1 Instagram
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://www.formula1.com/">
+                            F1 Website
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <p class="footer-bottom">
+            © 2026 Fatehatul Bushra • SI 338 Final Project
+        </p>
+    </footer>
+
+    <script src="dist/js/lightbox-plus-jquery.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
