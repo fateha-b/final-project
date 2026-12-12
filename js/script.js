@@ -1,5 +1,5 @@
 /*
-We were told to consider reduced motion for accessibility. I used Orange’s accessibility guidelines to learn how to detect a visitor’s reduced-motion preference with JavaScript, and the Lightbox2 documentation to adjust its animation settings. I used these references to disable Lightbox’s fade and resize animations when reduced motion is preferred.
+I used Orange’s accessibility guidelines to learn how to detect a visitor’s reduced-motion preference with JavaScript, and the Lightbox2 documentation to adjust its animation settings. I used these references to disable Lightbox’s fade and resize animations when reduced motion is preferred.
 
 Orange. User preference media queries. https://a11y-guidelines.orange.com/en/articles/user-preference-media-queries/#detecting-user-preferences-in-javascript
 
