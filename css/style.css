@@ -25,6 +25,11 @@ h1, h2, h3 {
     line-height: 1.15;
 }
 
+.helmet-card h2 {
+    margin: 0 0 8px;
+    font-size: 26px;
+}
+
 a:focus-visible {
     outline: 3px solid #1769cc;
     outline-offset: 4px;
